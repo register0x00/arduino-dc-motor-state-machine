@@ -24,7 +24,7 @@ To replicate and test this circuit, you will need:
 
 ## 🚀 How to Build & Run
 1. Wire the button, LED, and L298N driver inputs to the Arduino pins specified above (ensure a common `GND` between the Arduino and the motor power supply).
-2. Open the `.ino` sketch in **Arduino IDE** or **PlatformIO**.
+2. Open the `robot.ino` sketch in **Arduino IDE** or **PlatformIO**.
 3. Upload the firmware to your board and press the button to cycle through the operational states.
 
 ## ⚡ Power Architecture
